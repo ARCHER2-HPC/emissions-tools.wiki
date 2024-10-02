@@ -6,10 +6,13 @@ power draw of compute nodes is used to estimate emissions.
 
 Usage:
 
-   jobemissions [-h] [--json] [--comparison COMPARE] [--noscope2] jobid
+```
+jobemissions [-h] [--json] [--comparison COMPARE] [--noscope2] jobid
+```
 
 positional arguments:
-  jobid                 JobID of the Slurm job to compute emissions for.
+
+|  jobid          |       JobID of the Slurm job to compute emissions for. |
 
 optional arguments:
   -h, --help            show this help message and exit
