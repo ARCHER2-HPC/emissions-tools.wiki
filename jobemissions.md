@@ -12,16 +12,16 @@ jobemissions [-h] [--json] [--comparison COMPARE] [--noscope2] jobid
 
 positional arguments:
 
-|  jobid          |       JobID of the Slurm job to compute emissions for. |
+- `jobid`:  JobID of the Slurm job to compute emissions for.
 
 optional arguments:
-  -h, --help            show this help message and exit
-  --json                Output in JSON format rather than human-readable text.
-  --comparison COMPARE  Specify emissions comparisons to print as a comma-
-                        separated list. Valid vales "food", "other", "non".
-                        "none" supresses reporting of emissions comparisons.
-                        Default is "food,other".
-  --noscope2            Turn off Scope 2 emissons estmates for the job.
+
+| Option | Description |
+|---|---|
+| `-h`, `--help` | Show the help message and exit |
+| `--json` | Output in JSON format rather than human-readable text. |
+| `--comparison COMPARE` | Specify emissions comparisons to print as a comma- separated list. Valid vales "food", "other", "none". "none" supresses reporting of emissions comparisons. Default is "food,other". |
+| `--noscope2` | Turn off Scope 2 emissons estmates for the job. |
 
 The carbon density for Scope 2 emissions is taken as the value for the
 location of ARCHER2 at the start of the job from carbonintensity.org.uk. Scope
