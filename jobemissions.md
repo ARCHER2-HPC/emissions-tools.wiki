@@ -15,13 +15,13 @@ lifetime of the service.
 For a description of how the Scope 2 and Scope 3 emissions are estimated see
 the [emissions-tools README](https://github.com/ARCHER2-HPC/emissions-tools/blob/main/README.md).
 
-## Usage
+## Usage
 
 ```
 jobemissions [-h] [--json] [--comparison COMPARE] [--noscope2] jobid
 ```
 
-### Positional arguments
+### Positional arguments
 
 - `jobid`:  JobID of the Slurm job to compute emissions for.
 
