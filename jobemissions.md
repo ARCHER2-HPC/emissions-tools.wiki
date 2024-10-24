@@ -31,7 +31,7 @@ jobemissions [-h] [--json] [--comparison COMPARE] [--noscope2] jobid
 |---|---|
 | `-h`, `--help` | Show the help message and exit |
 | `--json` | Output in JSON format rather than human-readable text. |
-| `--comparison COMPARE` | Specify emissions comparisons to print as a comma- separated list. Valid vales "food", "other", "none". "none" supresses reporting of emissions comparisons. Default is "food,other". |
+| `--comparison COMPARE` | Specify emissions comparisons to print as a comma- separated list. Valid vales "food", "other", "none". "none" supresses reporting of emissions comparisons. Default is "none". |
 | `--noscope2` | Turn off Scope 2 emissons estmates for the job. |
 
 
