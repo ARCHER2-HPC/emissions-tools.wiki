@@ -6,9 +6,9 @@ compute Scope 2 emissions, if energy data is not present in Slurm, the mean
 power draw of compute nodes is used to estimate emissions.
 
 The carbon density for Scope 2 emissions is taken as the value for the
-location of ARCHER2 at the start of the job from carbonintensity.org.uk. Scope
+location of ARCHER2 at the start of the job from [carbonintensity.org.uk](https://carbonintensity.org.uk). Scope
 3 emissions are computed based on the amount of resource used by the job (e.g.
-ikgCO2e/nodeh) and are calculated as the total Scope 3 emissions from the
+kgCO2e/nodeh) and are calculated as the total Scope 3 emissions from the
 service divided byt the total number of nodeh available over the projected
 lifetime of the service.
 
